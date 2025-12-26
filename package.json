@@ -1,9 +1,9 @@
 {
-  "name": "scratchpad",
+  "name": "scratchpad-snippet-manager",
   "displayName": "Scratchpad - Code Snippet Manager",
   "description": "A persistent clipboard manager for developers. Save, organize, and retrieve code snippets within your workspace.",
   "version": "1.0.0",
-  "publisher": "your-publisher-name",
+  "publisher": "AbhirupBardhan",
   "engines": {
     "vscode": "^1.85.0"
   },
